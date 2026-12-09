@@ -136,3 +136,5 @@ Email from Kate Bowers sent to BIBFRAME-ARM Task Force list on 10/23/2025:
 > [https://hollis.harvard.edu/primo-explore/search?query=sub,exact,Bowdoin%20Prize%20(Harvard%20University),AND&pfilter=pfilter,exact,archives_manuscripts,AND&tab=books&search_scope=HVD_HUA&vid=HVD2&mode=advanced&offset=0](https://urldefense.com/v3/__https://hollis.harvard.edu/primo-explore/search?query=sub,exact,Bowdoin*20Prize*20\(Harvard*20University\),AND&pfilter=pfilter,exact,archives_manuscripts,AND&tab=books&search_scope=HVD_HUA&vid=HVD2&mode=advanced&offset=0__;JSUl!!Dq0X2DkFhyF93HkjWTBQKhk!WH4TRNriVaA62GgGSq_cEa2QEw9r36-S30nxelRwp6sj43CnpgPrU61CDRPiyef8HsmUN8ZsuBgX0Yo199MSy1SsCQqj2u5Bv4_ysC44KvnEFrc$)
 >
 > Kate
+
+## Please post questions, comments, responses, etc. on [this issue](https://github.com/Art-and-Rare-Materials-BF-Ext/arm/issues/88)
