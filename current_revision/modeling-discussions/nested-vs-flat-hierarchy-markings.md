@@ -42,3 +42,5 @@ If Bookplate were subclassed under Label (the nested model), a Bookplate entity 
 **UI application/use case:** "I want all labels to display in the same area of the item page, regardless of type" .  
 **Flat model:** A user interface would need to be pre-programmed by someone who knows that arm:Bookplate and arm:Label are both different types of the same thing in order to display both bookplate1 and label1 together in the same area of the item page. If a new type of label were added to the data, the UI would need to be updated to know about it in order to display it appropriately.  
 **Nested model:** A user interface could use a single query to group all types of label on the item, including both bookplate1 and label1, in a single "Label" display area on the page. The ontology creates the semantic link between the two types of label, so the UI does not need to be pre-programmed with the specific types of label that exist in the data.  
+
+## Please post questions, comments, responses, etc. on [this issue](https://github.com/Art-and-Rare-Materials-BF-Ext/arm/issues/90)
