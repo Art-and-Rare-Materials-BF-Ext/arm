@@ -1,3 +1,5 @@
+# Nested vs. Flat Hierarchy: Markings
+
 Should ARM keep marking classes in a flat hierarchy or organize them into broader and narrower classes? Bookplates and labels are used as examples that suggest how that choice might affect search and display.
 
 **Example item:**
