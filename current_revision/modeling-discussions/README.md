@@ -5,3 +5,5 @@ Working papers, examples, and proposals supporting the ARM revision. These mater
 ## Topics
 
 - [Bibliographic citation modeling](bibliographic-citation-modeling/)
+- [Nested vs. Flat Hierarchy: Markings](nested-vs-flat-hierarchy-markings.md)
+- [Subclassing vs. Controlled Terms: AwardReceipt](subclassing-vs-controlled-terms-awardreceipt.md)
